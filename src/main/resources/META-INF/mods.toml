@@ -1,0 +1,13 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="AGPL-3.0-or-later"
+[[mods]]
+modId="ponder_harness"
+version="0.1.0"
+displayName="Ponder Authoring Harness"
+[[dependencies.ponder_harness]]
+modId="ponder"
+mandatory=true
+versionRange="[1.0.91]"
+ordering="AFTER"
+side="CLIENT"
